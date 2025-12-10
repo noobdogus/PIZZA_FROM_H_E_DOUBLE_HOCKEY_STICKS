@@ -32,7 +32,7 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
             return Lines[index];
         }
 
-        //NPC has 50% chance to heal the player for 3–6 HP
+        //NPC has 50% chance to heal the player for 5–15 HP (more for balance)
         public int TryHealPlayer()
         {
             bool willHeal = rng.NextDouble() < 0.50;
@@ -40,7 +40,7 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
             if (!willHeal)
                 return 0;
 
-            return rng.Next(3, 7); //range
+            return rng.Next(5, 15); //range
         }
 
         //method for calling npc.Talk() directly (located in dungeon cs)

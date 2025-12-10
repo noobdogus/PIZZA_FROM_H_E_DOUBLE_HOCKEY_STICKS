@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "33jNFO4+nl4=",
+  "dgSpecHash": "NkKXd5Leoec=",
   "success": true,
-  "projectFilePath": "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
+  "projectFilePath": "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\jaymi\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
     "C:\\Users\\jaymi\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",

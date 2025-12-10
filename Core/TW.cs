@@ -8,7 +8,7 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
 {
     public static class TW
     {
-        public static int Speed = 10;
+        public static int Speed = 1;
 
         public static void Write(string text)
         {

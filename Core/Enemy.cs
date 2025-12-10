@@ -18,25 +18,30 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
         public Enemy(string name)
         {
             Name = name;
+            string lower = name.ToLower();
 
             //adds characteristics to enemy based on type
-
-            if (name.ToLower() == "goblin")
+            if (lower == "goblin")
             {
                 HP = 12;
                 Damage = 4;
                 LootDropChance = 50;
             }
-            else
-            
-            //Imp
-
+            else if (lower == "boss")
             {
+                HP = 30;
+                Damage = 6;
+                LootDropChance = 0;   // no random junk drop
+            }
+            else
+            {
+                // Imp (default)
                 HP = 8;
                 Damage = 3;
                 LootDropChance = 30;
             }
         }
+
 
         public bool IsDead => HP <= 0;
 

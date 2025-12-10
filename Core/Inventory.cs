@@ -38,5 +38,33 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
         }
 
         public bool IsEmpty() => items.Count == 0;
+        public int CountShards()
+        {
+            int count = 0;
+
+            foreach (Item item in items)
+            {
+                if (item.Name.Equals("Demon Shard", StringComparison.OrdinalIgnoreCase))
+                    count++;
+            }
+
+            return count;
+        }
+
+        //demon shard remover after successful craft command execution
+        public void RemoveShards(int amount)
+        {
+            int removed = 0;
+
+            for (int i = items.Count - 1; i >= 0 && removed < amount; i--)
+            {
+                if (items[i].Name.Equals("Demon Shard", StringComparison.OrdinalIgnoreCase))
+                {
+                    items.RemoveAt(i);
+                    removed++;
+                }
+            }
+        }
+
     }
 }

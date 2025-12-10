@@ -16,11 +16,15 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
         {
             Stop();
 
-            output = new WaveOutEvent();
+            // load the audio file
             intro = new AudioFileReader(path);
             intro.Volume = volume;
 
-            output.Init(intro);
+            // wrap the file in a loop stream so it plays indefinitely
+            var loopStream = new LoopStream(intro);
+
+            output = new WaveOutEvent();
+            output.Init(loopStream);
             output.Play();
         }
 
@@ -28,6 +32,7 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
         {
             output?.Stop();
             output?.Dispose();
+
             intro?.Dispose();
 
             output = null;

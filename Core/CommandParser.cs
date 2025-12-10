@@ -96,7 +96,7 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
                         //Player dmg calculator
 
                         int crit = rng.Next(100);
-                        int dmg = (crit < 10) ? 6 : 3;             //(10% crit chance)
+                        int dmg = player.HasSword ? 10 : ((crit < 10) ? 6 : 3); //(10% crit chance) & guranteed 10 dmg if player has crafted demon shard sword
 
                         e.HP -= dmg;
                         TW.WriteLine(crit < 15
@@ -108,14 +108,19 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
                             TW.WriteLine($"The {e.Name} has been defeated...");
                             room.Enemies.Remove(e);
 
-                            if (e.DropsLoot())
+                            // NEW: full heal on kill
+                            player.Health = player.MaxHealth;
+                            Color.Green("Defeating the enemy restores you to FULL health!");
+
+                        if (e.DropsLoot())
                             {
                                 var loot = new Item("Demon Shard", "A glowing soul fragment.", false, false);
                                 room.Items.Add(loot);
                                 TW.WriteLine("The enemy dropped a DEMON SHARD..");
                             }
-                            break;
+                        break;
                         }
+
 
                         //Enemy counterattack 
 
@@ -174,6 +179,9 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
                 if (healed > 0)
                 {
                     player.Health += healed;
+                    if (player.Health > player.MaxHealth)
+                    player.Health = player.MaxHealth;  // clamp to max
+
                     TW.WriteLine($"{npcTalk.Name} offers you aid.");
                     TW.WriteLine($"You are HEALED for {healed} HP!");
                 }
@@ -190,6 +198,12 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
                     Game.PrintMap(dungeon, player);
                     break;
 
+                //craft command
+
+                case "craft":
+                Craft(player);
+                break;
+
                 //quit command
 
                 case "quit":
@@ -203,5 +217,28 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
                     break;
             }
         }
+        public static void Craft(Player player)
+        {
+            int shards = player.Inventory.CountShards();
+
+            if (player.HasSword)
+            {
+                TW.WriteLine("You already crafted the Demon Shard Sword!");
+                return;
+            }
+
+            if (shards < 5)
+            {
+                TW.WriteLine($"You need 5 Demon Shards to craft the Demon Shard Sword. You have {shards}.");
+                return;
+            }
+
+            player.Inventory.RemoveShards(5);
+            player.HasSword = true;
+
+            Color.Yellow("🔥You've successfully forged the DEMON SHARD SWORD!!!🔥");
+            TW.WriteLine("Your attacks now deal MASSIVE damage!");
+        }
+
     }
 }

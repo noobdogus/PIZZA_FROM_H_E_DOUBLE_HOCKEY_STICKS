@@ -22,3 +22,28 @@ C:\Users\jaymi\OneDrive\Desktop\school\ART 287\Project 3 James\PIZZA_FROM_H_E_DO
 C:\Users\jaymi\OneDrive\Desktop\school\ART 287\Project 3 James\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.pdb
 C:\Users\jaymi\OneDrive\Desktop\school\ART 287\Project 3 James\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.genruntimeconfig.cache
 C:\Users\jaymi\OneDrive\Desktop\school\ART 287\Project 3 James\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\ref\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.exe
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.deps.json
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.runtimeconfig.json
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.pdb
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.Asio.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.Core.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.Midi.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.Wasapi.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\NAudio.WinMM.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj.AssemblyReference.cache
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.AssemblyInfoInputs.cache
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.AssemblyInfo.cs
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj.CoreCompileInputs.cache
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.sourcelink.json
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FR.4D3D98E1.Up2Date
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\refint\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.dll
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.pdb
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.genruntimeconfig.cache
+C:\Users\jaymi\OneDrive\Documents\GitHub\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\obj\Debug\net8.0\ref\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.dll

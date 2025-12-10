@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9414ff598b33b08432940d48943ed89b996e46d")]
 [assembly: System.Reflection.AssemblyProductAttribute("PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

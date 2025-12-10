@@ -9,17 +9,20 @@ namespace PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.Core
     {
         public string Name { get; }
         public int Health { get; set; }
+        public int MaxHealth { get; }      // NEW
         public Inventory Inventory { get; }
         public int X { get; set; }
         public int Y { get; set; }
         public int DeliveredItems { get; set; }
+        public bool HasSword { get; set; } = false;
 
-        //Constructor with 4 arguments to match the Game.cs
 
+        // FINAL correct constructor
         public Player(string name, int health, int startX, int startY)
         {
             Name = name;
             Health = health;
+            MaxHealth = health;           // NEW: store starting max HP
             Inventory = new Inventory();
             X = startX;
             Y = startY;

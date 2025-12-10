@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj": {}
+    "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj": {
+    "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
+        "projectUniqueName": "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
         "projectName": "PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS",
-        "projectPath": "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
+        "projectPath": "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS.csproj",
         "packagesPath": "C:\\Users\\jaymi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jaymi\\OneDrive\\Desktop\\school\\ART 287\\Project 3 James\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\obj\\",
+        "outputPath": "C:\\Users\\jaymi\\OneDrive\\Documents\\GitHub\\PIZZA_FROM_H_E_DOUBLE_HOCKEY_STICKS\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jaymi\\AppData\\Roaming\\NuGet\\NuGet.Config"
